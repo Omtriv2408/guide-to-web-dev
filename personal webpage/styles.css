@@ -1,0 +1,14 @@
+H1 {color: rgb(23, 7, 7);}
+p {color: rgb(34, 6, 6);}
+ul li{color: rgb(153, 97, 51);}
+footer {color: darkmagenta}
+body {background-color: rgb(255, 223, 105);}
+form{color: brown;}
+ul{display: flex;
+flex-direction:row;
+flex-flow:row;
+gap: 20px;}
+ul{border:1px solid black;}
+ul{background-color: rgb(37, 220, 20);}
+h1{font-family: 'Times New Roman', Times, serif;font-weight: 300;font-style: normal;font-size: xx-large;text-align: center;text-transform: uppercase;color: darkblue;}
+ul{font-family: Verdana, Geneva, Tahoma, sans-serif;font-size:large;font-weight: 200;}
